@@ -1,0 +1,27 @@
+---
+import Button from "./Button.astro";
+
+const {
+  title = "Servicio (placeholder)",
+  description = "Descripción breve del servicio (placeholder)",
+  href,
+} = Astro.props;
+---
+
+<article
+  class="group flex h-full flex-col justify-between rounded-lg bg-white p-5 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-xl"
+>
+  <div>
+    <h3 class="text-base font-semibold text-slate-900">{title}</h3>
+    <p class="mt-2 text-sm text-slate-600">{description}</p>
+  </div>
+
+  {href && (
+    <div class="mt-4">
+      <Button href={href} variant="secondary" size="sm">
+        Más detalles
+      </Button>
+    </div>
+  )}
+</article>
+

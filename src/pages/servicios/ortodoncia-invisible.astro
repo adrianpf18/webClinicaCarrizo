@@ -1,0 +1,49 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Layout from "../../components/Layout.astro";
+import SectionTitle from "../../components/SectionTitle.astro";
+import Button from "../../components/Button.astro";
+---
+
+<BaseLayout title="Ortodoncia invisible - Clínica Dental Carrizo">
+  <Layout title="Ortodoncia invisible">
+    <section class="container-page py-12 space-y-6">
+      <SectionTitle
+        title="Ortodoncia invisible"
+        subtitle="Alineadores transparentes para corregir la posición de tus dientes con comodidad y discreción."
+      />
+
+      <div class="grid gap-6 md:grid-cols-[minmax(0,2fr)_minmax(0,1fr)]">
+        <div class="space-y-4 text-sm text-slate-700">
+          <p>
+            Texto descriptivo del servicio de ortodoncia invisible. Aquí podrás
+            explicar el funcionamiento de los alineadores, la duración
+            aproximada de los tratamientos y el tipo de casos en los que se
+            recomiendan.
+          </p>
+          <p>
+            También puedes detallar más adelante cómo se realiza el estudio
+            previo, el seguimiento de las revisiones y las ventajas estéticas y
+            de comodidad frente a la ortodoncia tradicional.
+          </p>
+
+          <Button href="/contacto" variant="primary" size="md">
+            Pedir cita para ortodoncia invisible
+          </Button>
+        </div>
+
+        <aside class="space-y-3 rounded-lg bg-offwhite p-4 text-xs text-slate-700 shadow-soft">
+          <h2 class="text-sm font-semibold text-slate-900">
+            Ideal para
+          </h2>
+          <ul class="mt-1 list-disc space-y-1 pl-4">
+            <li>Adultos que buscan una opción discreta.</li>
+            <li>Pacientes que trabajan de cara al público.</li>
+            <li>Personas que valoran poder quitarse los alineadores puntualmente.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </Layout>
+</BaseLayout>
+

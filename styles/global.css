@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lavender: #A3A0F7;
+  --color-terracotta: #FF6F3C;
+  --color-strawberry: #FF3B3F;
+  --color-clinical: #DFF6F0;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --radius-lg: 8px;
+  --shadow-soft: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-900 font-sans antialiased;
+  }
+  a {
+    @apply text-lavender underline-offset-2;
+  }
+  a:hover {
+    @apply text-terracotta;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}

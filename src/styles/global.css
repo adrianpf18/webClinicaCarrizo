@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3D5FC0;
+  --color-orange: #E8832A;
+  --color-green: #5BAD5E;
+  --color-purple: #6B4FA0;
+  --color-red: #C0392B;
+  --color-white: #FFFFFF;
+  --color-offwhite: #F8F9FA;
+  --color-text: #1A1A2E;
+  
+  --shadow-soft: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  --font-sans: "Inter", "sans-serif";
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-slate-900 font-sans antialiased;
+  }
+
+  a {
+    @apply text-primary underline-offset-2;
+  }
+
+  a:hover {
+    @apply text-orange;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}

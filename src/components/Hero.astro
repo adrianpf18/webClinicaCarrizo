@@ -1,0 +1,50 @@
+---
+import Button from "./Button.astro";
+
+const {
+  title = "Sonríe con confianza en Clínica Dental Carrizo",
+  subtitle = "Tratamientos modernos, un equipo cercano y una experiencia cómoda desde la primera visita.",
+} = Astro.props;
+---
+
+<section class="bg-offwhite/60">
+  <div
+    class="container-page flex flex-col items-center gap-10 py-16 md:flex-row md:items-center"
+  >
+    <div class="max-w-xl space-y-6">
+      <h1 class="text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+        {title}
+      </h1>
+      <p class="text-base text-slate-600 sm:text-lg">
+        {subtitle}
+      </p>
+      <div class="flex flex-wrap items-center gap-4">
+        <Button href="/contacto" variant="primary" size="lg">
+          Pedir cita
+        </Button>
+        <Button href="/servicios" variant="ghost" size="lg">
+          Ver tratamientos
+        </Button>
+      </div>
+      <p class="text-xs text-slate-500">
+        Revisiones periódicas, ortodoncia invisible, implantes dentales y más, adaptados a tu sonrisa.
+      </p>
+    </div>
+
+    <div
+      class="relative h-56 w-full max-w-md overflow-hidden rounded-2xl bg-white shadow-soft md:h-72"
+      aria-hidden="true"
+    >
+      <div class="absolute inset-0 bg-gradient-to-br from-primary/80 via-offwhite/80 to-orange/80" />
+      <div class="relative flex h-full flex-col justify-between p-6 text-white">
+        <p class="text-sm font-medium">
+          Ambiente acogedor, tecnología actual y un equipo que escucha.
+        </p>
+        <p class="text-xs text-white/80">
+          Ilustración / imagen de la clínica o del equipo se incorporará aquí.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+

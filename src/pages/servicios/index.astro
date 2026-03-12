@@ -1,0 +1,58 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Layout from "../../components/Layout.astro";
+import SectionTitle from "../../components/SectionTitle.astro";
+import ServicesGrid from "../../components/ServicesGrid.astro";
+
+const services = [
+  {
+    title: "Revisiones y limpiezas",
+    description:
+      "Citas periódicas para revisar encías, dientes y mantener la boca sana.",
+    href: "/servicios/revisiones",
+  },
+  {
+    title: "Implantes dentales",
+    description:
+      "Piezas fijas y estables para recuperar la función y estética de tu sonrisa.",
+    href: "/servicios/implantes-dentales",
+  },
+  {
+    title: "Ortodoncia invisible",
+    description:
+      "Alineadores transparentes cómodos y discretos para adultos y jóvenes.",
+    href: "/servicios/ortodoncia-invisible",
+  },
+  {
+    title: "Apnea del sueño",
+    description:
+      "Dispositivos personalizados que mejoran la respiración y la calidad del descanso.",
+    href: "/servicios/apnea-del-sueno",
+  },
+  {
+    title: "Bruxismo",
+    description:
+      "Férulas de descarga y seguimiento para aliviar tensiones y proteger esmalte.",
+    href: "/servicios/bruxismo",
+  },
+  {
+    title: "Estética dental",
+    description:
+      "Blanqueamiento y pequeños retoques para una sonrisa luminosa y natural.",
+    href: "/servicios/estetica-dental",
+  },
+];
+---
+
+<BaseLayout title="Servicios - webClinicaCarrizo">
+  <Layout title="Servicios">
+    <section class="container-page py-10 space-y-4">
+      <SectionTitle
+        title="Tratamientos pensados para tu día a día"
+        subtitle="Explora los servicios que ofrecemos en la clínica. Cada tratamiento se adapta a tus necesidades."
+      />
+    </section>
+    <ServicesGrid services={services} />
+  </Layout>
+</BaseLayout>
+

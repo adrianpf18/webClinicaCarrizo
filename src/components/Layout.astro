@@ -1,0 +1,15 @@
+---
+import Header from "./Header.astro";
+import Footer from "./Footer.astro";
+
+const { title } = Astro.props;
+---
+
+<!-- Layout interno que envuelve el contenido de cada página -->
+<Header {title} />
+<main>
+  <!-- Contenido principal de la página -->
+  <slot />
+</main>
+<Footer />
+

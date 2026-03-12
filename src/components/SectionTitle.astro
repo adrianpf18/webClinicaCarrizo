@@ -1,0 +1,9 @@
+---
+const { title = "Título sección (placeholder)", subtitle } = Astro.props;
+---
+
+<header class="space-y-2">
+  <h2 class="text-2xl font-semibold text-slate-900">{title}</h2>
+  {subtitle && <p class="text-sm text-slate-600">{subtitle}</p>}
+</header>
+

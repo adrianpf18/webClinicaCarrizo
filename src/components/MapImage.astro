@@ -1,0 +1,24 @@
+---
+const { alt = "Mapa de ubicación de Clínica Dental Carrizo" } = Astro.props;
+---
+
+<section class="container-page py-10 space-y-4">
+  <h2 class="text-lg font-semibold text-slate-900">
+    ¿Dónde estamos?
+  </h2>
+  <p class="text-sm text-slate-600">
+    Mapa interactivo o imagen del mapa se integrará aquí.
+  </p>
+
+  <div class="overflow-hidden rounded-lg bg-slate-100 shadow-soft">
+    <div class="aspect-[16/9] w-full">
+      <iframe
+        title={alt}
+        loading="lazy"
+        class="h-full w-full border-0"
+        src="about:blank"
+      />
+    </div>
+  </div>
+</section>
+

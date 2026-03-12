@@ -1,0 +1,54 @@
+---
+interface TeamMember {
+  name: string;
+  role: string;
+  bio: string;
+}
+
+const { team = [] as TeamMember[] } = Astro.props;
+---
+
+<section class="bg-offwhite py-14">
+  <div class="container-page space-y-8">
+    <header class="max-w-2xl">
+      <h2 class="text-2xl font-semibold text-slate-900">
+        Un equipo que te acompaña
+      </h2>
+      <p class="mt-2 text-sm text-slate-600">
+        Profesionales cercanos que explican cada paso con claridad para que
+        siempre te sientas tranquilo.
+      </p>
+    </header>
+
+    <div
+      class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+      aria-label="Equipo de la clínica"
+    >
+      {team.map((member) => (
+        <article
+          class="flex flex-col gap-3 rounded-lg bg-white p-5 shadow-soft transition duration-200 hover:-translate-y-1 hover:shadow-xl"
+        >
+          <div class="flex items-center gap-3">
+            <div
+              class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/90 text-sm font-semibold text-white"
+              aria-hidden="true"
+            >
+              {member.name
+                .split(" ")
+                .map((p) => p[0])
+                .join("")}
+            </div>
+            <div>
+              <h3 class="text-sm font-semibold text-slate-900">
+                {member.name}
+              </h3>
+              <p class="text-xs text-slate-600">{member.role}</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-600">{member.bio}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+

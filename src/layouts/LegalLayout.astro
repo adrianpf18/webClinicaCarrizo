@@ -1,0 +1,19 @@
+---
+import "../styles/global.css";
+
+const { title = "Información legal - Clínica Dental Carrizo" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+  </head>
+  <body class="bg-white text-slate-900">
+    <main class="container-page py-12 space-y-6">
+      <slot />
+    </main>
+  </body>
+</html>

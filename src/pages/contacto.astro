@@ -1,0 +1,126 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Layout from "../components/Layout.astro";
+import SectionTitle from "../components/SectionTitle.astro";
+import MapImage from "../components/MapImage.astro";
+import Button from "../components/Button.astro";
+---
+
+<BaseLayout title="Contacto - Clínica Dental Carrizo">
+  <Layout title="Contacto">
+    <section class="container-page py-12 grid gap-10 md:grid-cols-2">
+      <div class="space-y-5">
+        <SectionTitle
+          title="Pide tu cita o consúltanos tus dudas"
+          subtitle="Rellena el formulario y te responderemos lo antes posible para confirmar la hora que mejor te encaje."
+        />
+
+        <form
+          class="space-y-4"
+          aria-label="Formulario de contacto de Clínica Dental Carrizo"
+        >
+          <div class="flex flex-col gap-1">
+            <label for="nombre" class="text-sm font-medium text-slate-800">
+              Nombre y apellidos
+            </label>
+            <input
+              id="nombre"
+              name="nombre"
+              type="text"
+              required
+              class="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <label for="email" class="text-sm font-medium text-slate-800">
+              Correo electrónico
+            </label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              class="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <label for="telefono" class="text-sm font-medium text-slate-800">
+              Teléfono
+            </label>
+            <input
+              id="telefono"
+              name="telefono"
+              type="tel"
+              class="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            />
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <label for="mensaje" class="text-sm font-medium text-slate-800">
+              Mensaje
+            </label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="4"
+              class="rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            />
+          </div>
+
+          <div class="flex items-start gap-2">
+            <input
+              id="privacidad"
+              name="privacidad"
+              type="checkbox"
+              required
+              class="mt-1 h-4 w-4 rounded border-slate-300 text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            />
+            <label
+              for="privacidad"
+              class="text-xs text-slate-700"
+            >
+              He leído y acepto la{" "}
+              <a href="/politica-de-privacidad" class="underline">
+                política de privacidad
+              </a>
+              .
+            </label>
+          </div>
+
+          <Button type="submit" variant="primary" size="md">
+            Enviar mensaje
+          </Button>
+        </form>
+      </div>
+
+      <div class="space-y-6">
+        <div class="rounded-lg bg-slate-50 p-5 text-sm text-slate-700 shadow-soft">
+          <h2 class="text-base font-semibold text-slate-900">
+            Información de contacto
+          </h2>
+          <p class="mt-2">
+            Calle Ejemplo 123<br />
+            24000 Carrizo, León
+          </p>
+          <p class="mt-2">
+            Teléfono:{" "}
+            <a href="tel:+34123456789" class="font-semibold">
+              +34 123 456 789
+            </a>
+          </p>
+          <p class="mt-2">
+            Correo:{" "}
+            <a href="mailto:info@clinicacarrizo.es" class="font-semibold">
+              info@clinicacarrizo.es
+            </a>
+          </p>
+        </div>
+
+        <MapImage />
+      </div>
+    </section>
+  </Layout>
+</BaseLayout>
+
